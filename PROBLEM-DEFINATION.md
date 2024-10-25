@@ -7,4 +7,3 @@ The machine should be able cut a paper of A4 size and should be able cut 1 paper
 Problem definition 1.3 
 The machine should be able to cut the paper of any shape with accurate dimensions. It should make less noise while paper cutting process is going on and the machine should be able to alert once the process is done or any inconvenience occurs during the process and the machine should have biometric sensors to keep the machine more secured.
 
-
