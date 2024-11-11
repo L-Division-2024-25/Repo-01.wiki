@@ -25,5 +25,6 @@ The machine should be able to cut the paper of any shape with accurate dimension
 |11|CUT PAPERS IN ACCURATE DIMENSIONS|YES|...|YES|...|
 |12|SHOULD ALERT IF ANY INCONVENIENCE OCCURS IN MACHINE|YES|...|YES|...|
 |13|THICKNESS OF THE PAPER|0.05mm|...|...|YES|
+|14|TYPE OF PAPER|YES|YES|...|...|
 
 
