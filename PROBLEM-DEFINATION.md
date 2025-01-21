@@ -5,9 +5,7 @@ Problem definition 1.2
 The machine should be able cut a paper of maximum 18cm and should be able cut 1 paper at a time consuming less time. The machine should be less than 5 thousand and weight has to be less than 5 kg.
 
 Problem definition 1.3 
-The machine should be able to cut the paper of any shape with accurate dimensions. It should make less noise while paper cutting process is going on and the machine should be able to alert once the process is done or any inconvenience occurs during the process.
-
-
+The machine should be able to cut the paper with accurate dimensions. It should make less noise while paper cutting process is going on.
 
 |SLNO|QUESTIONS|ANSWERS|OBJECTIVES|FUNCTIONS|CONSTRAINTS|
 |-|--|--|--|--|--|
