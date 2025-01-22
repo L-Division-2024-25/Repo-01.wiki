@@ -1,5 +1,27 @@
 https://cad.onshape.com/documents/2cd949628fe1a92e968694b0/w/36bec465f7efb3cc535dd6f0/e/c0d5cc516a98a0a1b4db49d0?renderMode=0&uiState=6757c5423c301e5ce09f1628
 
+2D SKETCH OF PARTS 
+
+   BASE 
+![WhatsApp Image 2025-01-23 at 01 06 25_8d58f160](https://github.com/user-attachments/assets/6131d8a2-357d-4b42-a1a6-5abe966e56d6)
+
+   ROLLER 
+![WhatsApp Image 2025-01-23 at 01 06 46_224bd061](https://github.com/user-attachments/assets/684a8f01-18f9-4efb-8875-9f3237d92492)
+    
+   BASE FOR CUTTER
+![WhatsApp Image 2025-01-23 at 01 09 12_a057f981](https://github.com/user-attachments/assets/c5e8eb5a-1f5c-4d01-a1d2-c6408780ce1b)
+
+
+   SIDE STAND
+
+![WhatsApp Image 2025-01-23 at 01 09 27_ff676b77](https://github.com/user-attachments/assets/cfd28026-0a56-4386-8d1f-e3208af4c3c4)
+ 
+  HANDLE TO SLIDE THE BLADE
+![WhatsApp Image 2025-01-23 at 01 12 04_05ba7b0e](https://github.com/user-attachments/assets/03242270-b931-4023-8756-2b311ba729ee)
+
+
+    3D-MODEL SKETCHES
+
                                                 ISOMETRIC VIEW
 ![Screenshot 2025-01-23 004842](https://github.com/user-attachments/assets/88645606-c326-4e64-b4cd-75a28f5e49df)
 
@@ -9,6 +31,7 @@ https://cad.onshape.com/documents/2cd949628fe1a92e968694b0/w/36bec465f7efb3cc535
 
                                                   SIDE VIEW
 ![Screenshot 2025-01-23 004946](https://github.com/user-attachments/assets/1f848f05-09be-4272-bf11-d71e1579c0ca)
+
 
 
         CIRCUIT DIAGRAM
