@@ -1,78 +1,72 @@
 CYLINDER 1
 
-height of cylinder = h= 13cm
+height of cylinder = h= 10cm
 
 radius of cylinder = r = 1.25cm
 
 density of cylinder = ρ =1.185
 
 Volume of cylinder= πr²h
-                  = 3.142 * r * h = 3.142 * 13 * 1.25 = 49.0625 cm³
+                  = 3.142 * r^2 * h = 3.142 * 10 * 1.25^2 = 49.0625 cm³
 
 
 Mass (m) = Volume × Density
 =49.0625* 1.185
 =58.1391 g
-=0.0581 kg
 
 SECOND CYLINDER:
 
-h=19 cm, r=0.2 cm,  ρ=1.185
+h=19 cm, r=1 cm,  ρ=1.185
 
 Volume of cylinder= πr²h
-=(3.14)(0.2)²(19)
-=2.3864 cm³
+=(3.14)(1)²(19)
+=59.6980 cm³
 
 Mass (m) = Volume × Density
-=2.3864 *1.185
-=2.8279 g
-=0.0028 kg
+=59.6980 *1.185
+=70.7421 g
+
 
 CYLINDER 3 :
 
-h=19 cm, r=0.2 cm,  ρ=1.185
+h=19 cm, r=1 cm,  ρ=1.185
 
 Volume of cylinder= πr²h
-=(3.14)(0.2)²(19)
-=2.3864 cm³
+=(3.14)(1)²(19)
+=59.6980 cm³
 
 Mass (m) = Volume × Density
-=2.3864 *1.185
-=2.8279 g
-=0.0028 kg
+=59.6980 *1.185
+=70.7421 g
 
 
 Total mass:
 
-Total mass = 0.00028 + 0.00028 + 0.00581 
-=0.00637kg
+Total mass = 70.75 + 070.75 + 58.1 
+=199.6 g
 
 Weight (W):
 W = m × g = F
-= 0.0637× 9.8
-= 0.06243 N
+= 199.6 × 9.8
+= 1956.1 N
 
 To calculate motor sizing and battery sizing
 
-Weight = 0.6243 N
+Weight = 1.9561 N
         F = W
           =m*g
-          =0.00637* 9.8
-          = 0.06243 N
-
-Measured radius = 1.25
+          =199.6* 9.8
+          = 1956.1  N
 
 coefficient of friction between nylon rod and paper is 0.5 .
 
 Torque = F*r*u
-       = 0.06243 * 1.25 * 0.5
-       =0.03902 Nm
-
-       T=0.03902 Nm   m=0.0637 kg
+       = 1956.1 * 3.7 * 0.5
+       =3.6188 Ncm
 
 Total Torque: Assuming a factor of 1.5 for additional load or safety margin:
 
-Total=  0.03902 * 1.5=   0.0585 Nm
+Total=  3.6188 * 1.5=  5.4282 Ncm
 
-THEREFORE THE MOTOR SELECTED IS 45 RPM DC GEARED MOTOR WHICH PRODUCES A TORQUE OF 
+THEREFORE, THE MOTOR SELECTED IS 45 RPM DC GEARED MOTOR WHICH PRODUCES A TORQUE OF 5.42 Ncm including factor of safety.
  
