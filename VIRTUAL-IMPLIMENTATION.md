@@ -6,7 +6,7 @@ https://cad.onshape.com/documents/2cd949628fe1a92e968694b0/w/36bec465f7efb3cc535
 ![WhatsApp Image 2025-01-23 at 01 06 25_8d58f160](https://github.com/user-attachments/assets/6131d8a2-357d-4b42-a1a6-5abe966e56d6)
 
    ROLLER 
-![WhatsApp Image 2025-01-23 at 01 06 46_224bd061](https://github.com/user-attachments/assets/684a8f01-18f9-4efb-8875-9f3237d92492)
+![WhatsApp Image 2025-01-23 at 01 18 23_ebeb069f](https://github.com/user-attachments/assets/fad3841f-6bb3-4d24-9798-36a05b215662)
     
    BASE FOR CUTTER
 ![WhatsApp Image 2025-01-23 at 01 09 12_a057f981](https://github.com/user-attachments/assets/c5e8eb5a-1f5c-4d01-a1d2-c6408780ce1b)
