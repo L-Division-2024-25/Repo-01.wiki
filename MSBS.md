@@ -42,7 +42,7 @@ Mass (m) = Volume × Density
 
 Total mass:
 
-Total mass = 70.75 + 070.75 + 58.1 
+Total mass = 70.75 + 70.75 + 58.1 
 =199.6 g
 
 Weight (W):
@@ -70,3 +70,11 @@ Total=  3.6188 * 1.5=  5.4282 Ncm
 
 THEREFORE, THE MOTOR SELECTED IS 45 RPM DC GEARED MOTOR WHICH PRODUCES A TORQUE OF 5.42 Ncm including factor of safety.
  
+
+
+
+ADAPTER SELECTION:
+
+POWER VALUE =2 * 5^* 1.2 = 12V
+
+BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
