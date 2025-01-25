@@ -81,3 +81,17 @@ therefore, Force = m*g = 41.475*9.8 = 0.406N
 let, co-efficient of embodied energy for acrylic sheet = 120 MJ/kg
 
 therefore, Embodied energy = 120*mass = 120*0.04147 = 4.976 MJ
+
+Base:(foam sheet)
+
+length of foam sheet = 30cm
+
+breadth of the foam sheet = 30cm
+
+thickness of the foam sheet = 0.2cm
+
+volume of foam sheet = 30*30*0.2=180cm^3=0.000180 m^3 
+
+embodied energy per unit volume for the foam sheet is 180 MJ/m^3
+
+Embodied Energy of foam sheet is = 180 * 0.000180 = 0.0324MJ
