@@ -1,4 +1,3 @@
-https://cad.onshape.com/documents/2cd949628fe1a92e968694b0/w/36bec465f7efb3cc535dd6f0/e/c0d5cc516a98a0a1b4db49d0?renderMode=0&uiState=6757c5423c301e5ce09f1628
 
 2D SKETCH OF PARTS 
 
@@ -18,6 +17,13 @@ https://cad.onshape.com/documents/2cd949628fe1a92e968694b0/w/36bec465f7efb3cc535
  
   HANDLE TO SLIDE THE BLADE
 ![WhatsApp Image 2025-01-23 at 01 12 04_05ba7b0e](https://github.com/user-attachments/assets/03242270-b931-4023-8756-2b311ba729ee)
+
+   BLADE 
+
+![WhatsApp Image 2025-01-25 at 16 23 58_33a2f9c8](https://github.com/user-attachments/assets/c8d111a2-82cb-4dcb-98a6-5db08b32bc76)
+
+  
+![WhatsApp Image 2025-01-25 at 16 24 55_8349d36c](https://github.com/user-attachments/assets/f31276d5-86f3-41f2-99dc-cbb53ff1b3c1)
 
 
     3D-MODEL SKETCHES
